@@ -1,0 +1,36 @@
+HUONG DAN HOC SINH - NHIEM VU 1, BAI 8 TIN 9
+Khong can tai khoan Google, khong can dang nhap.
+
+Phan mem dung: MindMaple Lite (phan mem trong SGK)
+- Mien phi, khong dang ky, khong can tai khoan Google.
+- Cai mot lan tren may tinh lop la dung duoc.
+- Tai ve: tim "MindMaple Lite 1.71" tren FileHippo, file khoang 9 MB.
+
+Thu muc DuAnTrienLam co san 3 file:
+1. KinhPhi.xlsx
+2. Pascaline.jpg
+3. CharlesBabbage.docx
+
+CAC BUOC LAM (theo SGK trang 30-31):
+a) Tao so do tu duy
+- Mo MindMaple Lite.
+- Tao so do moi, chu de chinh: Luoc su cong cu tinh toan
+- Them 3 nhanh:
+  1. Kinh phi trien lam
+  2. May tinh co hoc Pascaline
+  3. Charles Babbage
+- Luu ten: LuocSu.emm
+
+b) Dinh kem tep
+- Chon nhanh Kinh phi trien lam, chon Insert > Attachment > Attachment, chon file KinhPhi.xlsx, bam Open.
+- Lam tuong tu: nhanh Pascaline dinh kem Pascaline.jpg; nhanh Babbage dinh kem CharlesBabbage.docx.
+
+c) Dinh kem duong lien ket video
+- Chon nhanh Charles Babbage, chon Insert > Hyperlink.
+- Dan link video vao o Link to, bam OK.
+- Link video dung: https://www.youtube.com/watch?v=ZbcDOTLrPeI
+  (Link trong SGK da hong, khong mo duoc.)
+
+Neu may khong cai duoc MindMaple Lite, dung Freeplane:
+- Tai ban "Freeplane-Setup-with-Java" (da co san Java, khong can cai them), mien phi, khong can tai khoan.
+- Mo file LuocSu.mm co san trong thu muc nay.
